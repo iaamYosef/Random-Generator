@@ -1,6 +1,6 @@
 # Random Generator
 
-Need a number for a game or a quick decision? Random Generator lets you leave the choice to chance on Android.
+Generate random numbers for games, drawings, and everyday decisions on Android. You can also add photos and videos to a hidden gallery inside the app.
 
 ## [↓ Download Random Generator 1.0.0 for Android](https://github.com/iaamYosef/iaamyosef.github.io/releases/download/random-generator-v1.0.0/app-release.apk)
 
@@ -19,8 +19,6 @@ Need a number for a game or a quick decision? Random Generator lets you leave th
 ### Feedback
 
 [Report a bug or suggest a feature](https://github.com/iaamYosef/Random-Generator/issues). For bugs, include your Android version, the APK you installed, and steps to reproduce the issue. Please leave out personal information.
-
-If Random Generator is useful to you, select **Star** at the top of this page to support the project.
 
 ---
 
